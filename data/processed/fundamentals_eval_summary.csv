@@ -1,0 +1,2 @@
+total_companies,avg_score_strong_bucket,avg_score_mixed_bucket,avg_score_weak_bucket,bucket_match_rate,recommendation_match_rate,expected_bucket_counts,actual_recommendation_counts
+11,62.2694,54.5447,41.4528,1.0,0.9091,"{""mixed"": 4, ""strong"": 4, ""weak"": 3}","{""Good"": 4, ""Moderate"": 4, ""Weak"": 3}"

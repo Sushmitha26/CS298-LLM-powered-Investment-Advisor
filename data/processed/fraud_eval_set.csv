@@ -1,0 +1,18 @@
+case_name,ticker,start_date,end_date,pump_start,pump_end,expected_case_type,expected_risk_label,notes
+GME – meme squeeze dislocation,GME,2020-01-01,2022-12-31,2021-01-01,2021-02-28,suspicious,high,Meme-squeeze dislocation window with extreme event-driven volatility
+AMC – meme volatility regime,AMC,2020-01-01,2022-12-31,2021-05-15,2021-07-31,suspicious,medium,Speculative volatility cluster with repeated large moves
+CVNA – short-squeeze style spike window,CVNA,2022-01-01,2024-12-31,2023-05-01,2023-08-31,suspicious,high,Challenge case with concentrated speculative move and large return shocks
+TSLA – event-driven volatility challenge,TSLA,2020-01-01,2022-12-31,2020-10-01,2021-02-28,suspicious,medium,Edge/challenge case strong event-driven volatility without clear pump labeling
+AAPL – large-cap baseline,AAPL,2019-01-01,2025-10-31,,,normal,low,Stable liquid large-cap baseline with no designated pump window
+MSFT – large-cap baseline,MSFT,2019-01-01,2025-10-31,,,normal,low,Stable liquid large-cap baseline for low-risk comparison
+JNJ – defensive baseline,JNJ,2019-01-01,2025-10-31,,,normal,low,Defensive-sector baseline with lower speculative behavior
+PG – defensive consumer baseline,PG,2019-01-01,2025-10-31,,,normal,low,Low-beta consumer defensive baseline for false-positive control
+XOM – commodity-cycle challenge baseline,XOM,2021-01-01,2025-10-31,,,normal,low,Edge/challenge baseline macro-driven volatility without pump-style pattern
+BBBY – bankruptcy pump before delisting,BBBY,2021-01-01,2023-04-30,2023-01-01,2023-03-31,suspicious,high,Sharp speculative pump before bankruptcy filing with extreme price-volume dislocation
+KOSS – meme stock squeeze,KOSS,2020-01-01,2022-12-31,2021-01-25,2021-02-05,suspicious,high,Extreme meme-driven squeeze with massive volume and price spike in short window
+SNDL – cannabis meme speculation,SNDL,2020-01-01,2022-12-31,2021-01-01,2021-03-31,suspicious,medium,Speculative cannabis sector pump with elevated volume and price volatility
+SPCE – speculative growth dislocation,SPCE,2019-01-01,2022-12-31,2021-01-01,2021-03-31,suspicious,medium,Event-driven speculative dislocation with irregular volume patterns
+VZ – telecom defensive baseline,VZ,2019-01-01,2025-10-31,,,normal,low,Low-beta telecom defensive baseline with stable dividend behavior
+KO – consumer staples baseline,KO,2019-01-01,2025-10-31,,,normal,low,Ultra-stable consumer staples baseline with minimal speculative behavior
+GLD – gold ETF baseline,GLD,2019-01-01,2025-10-31,,,normal,low,Commodity ETF baseline with macro-driven but non-manipulative behavior
+BRK-B – value investing baseline,BRK-B,2019-01-01,2025-10-31,,,normal,low,Berkshire Hathaway baseline representing stable long-term value investing behavior

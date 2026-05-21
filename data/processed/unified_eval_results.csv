@@ -1,0 +1,7 @@
+ticker,company_id,company_name,filings_indexed,indexed_chunk_count,fundamentals_available,fundamentals_overall_score,fundamentals_recommendation,fundamentals_confidence,anomaly_available,anomaly_risk,anomaly_confidence,anomaly_ratio,integrated_summary_generated,integrated_stance,suggested_next_action
+AAPL,320193,Apple Inc,True,100,True,58.152972907000546,Moderate,high,True,medium,medium,0.036231884057971016,True,Mixed,Validate strengths and weak points with filing evidence.
+TSLA,1318605,Tesla Motors Inc,True,100,True,44.10352474939811,Weak,high,True,medium,medium,0.036231884057971016,True,Needs More Review,Collect missing module evidence before interpretation.
+NVDA,1045810,Nvidia Corp,True,100,True,67.56840259101278,Good,high,True,medium,medium,0.034782608695652174,True,Mixed,Validate strengths and weak points with filing evidence.
+JAMN,,,False,0,False,,,,True,medium,low,0.04251386321626617,True,Needs More Review,Collect missing module evidence before interpretation. Filing guidance unavailable.
+OST,,,False,0,False,,,,True,low,medium,0.030612244897959183,True,Mixed,Validate strengths and weak points with filing evidence. Filing guidance unavailable.
+SNDL,,,False,0,False,,,,True,medium,medium,0.0391304347826087,True,Needs More Review,Collect missing module evidence before interpretation. Filing guidance unavailable.

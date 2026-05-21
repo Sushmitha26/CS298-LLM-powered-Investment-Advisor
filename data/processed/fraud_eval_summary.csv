@@ -1,0 +1,5 @@
+method,total_cases,usable_rows,skipped_rows_no_data,risk_low_count,risk_medium_count,risk_high_count,risk_label_agreement,case_type_agreement,avg_anomaly_ratio_suspicious,avg_anomaly_ratio_normal,avg_rule_flags_suspicious,avg_rule_flags_normal
+autoregressive,17,17,0,11,4,2,0.8235,0.8235,0.031007,0.022729,1.125,0.0
+dbscan,17,17,0,9,3,5,0.8235,1.0,0.07444,0.040695,2.25,0.0
+isolation_forest,17,17,0,10,2,5,0.7647,0.8824,0.032968,0.03192,2.25,0.0
+transformer_autoencoder,17,17,0,8,3,6,0.7059,0.9412,0.301789,0.087117,2.25,0.0

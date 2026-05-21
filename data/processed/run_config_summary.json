@@ -1,0 +1,270 @@
+{
+  "generated_at_utc": "2026-05-09T07:32:16.011881+00:00",
+  "project_root": "/Users/spartan/Downloads/CS297/investment_advisor",
+  "ask_filings": {
+    "llm_grounded_answer_model": "gpt-4o-mini",
+    "embedding_model": "text-embedding-3-small",
+    "vector_store_type": "Chroma",
+    "persist_directory": "/Users/spartan/Downloads/CS297/investment_advisor/data/processed/rag_chroma",
+    "collection_name": "filings_section_aware",
+    "chunking_strategy": "section_aware",
+    "chunk_size_chars": 1500,
+    "chunk_overlap_chars": 200,
+    "default_top_k_retrieval": 4,
+    "initial_retrieval_pool_before_rerank": 12,
+    "reranking_enabled": true,
+    "reranking_method": "heuristic rerank (vector rank + keyword overlap + section bonus) with diversity-aware greedy selection",
+    "ticker_constrained_retrieval_enabled": true,
+    "fallback_rule_based_available": true,
+    "manifest_snapshot": {
+      "total_chunks": 3564,
+      "max_chunks_per_ticker": null,
+      "raw_chunks_before_balance": 3564
+    }
+  },
+  "fundamentals_scoring": {
+    "major_scoring_dimensions": [
+      "Profitability",
+      "Balance Sheet",
+      "Cash Flow Quality",
+      "Growth"
+    ],
+    "dimension_keys": [
+      "profitability_score",
+      "leverage_score",
+      "cashflow_score",
+      "growth_score"
+    ],
+    "overall_score_scale": "0-100",
+    "recommendation_thresholds": [
+      {
+        "min_inclusive": null,
+        "max_exclusive": 45.0,
+        "label": "Weak"
+      },
+      {
+        "min_inclusive": 45.0,
+        "max_exclusive": 60.0,
+        "label": "Moderate"
+      },
+      {
+        "min_inclusive": 60.0,
+        "max_exclusive": 75.0,
+        "label": "Good"
+      },
+      {
+        "min_inclusive": 75.0,
+        "max_exclusive": null,
+        "label": "Strong"
+      }
+    ],
+    "subscore_weights": {
+      "profitability_score": 0.3,
+      "leverage_score": 0.25,
+      "cashflow_score": 0.25,
+      "growth_score": 0.2
+    },
+    "combination_method": "weighted-score based with renormalization over available dimensions; recommendation/confidence labels are rule-based thresholds on top.",
+    "missing_value_strategy": "each subscore averages available inputs; overall score requires >=2 available subscores; missing inputs are ignored via weight renormalization.",
+    "confidence_logic": "high when 4 subscores available and row_quality_label=high; medium when >=3 available; otherwise low.",
+    "canonical_field_mapping_summary": {
+      "canonical_alias_feature_count": 12,
+      "canonical_alias_counts_by_feature": {
+        "assets": 1,
+        "liabilities": 2,
+        "equity": 1,
+        "net_income": 1,
+        "operating_income": 1,
+        "cash": 2,
+        "operating_cash_flow": 1,
+        "shares_outstanding": 2,
+        "current_assets": 1,
+        "current_liabilities": 1,
+        "eps_basic": 1,
+        "eps_diluted": 1
+      },
+      "revenue_indicator_priority": [
+        "SalesRevenueNet",
+        "Revenues",
+        "SalesRevenueGoodsNet",
+        "SalesRevenueServicesNet"
+      ],
+      "score_input_clip_spec_count": 12,
+      "score_input_clip_specs": [
+        {
+          "source_column": "net_margin",
+          "score_input_column": "net_margin_score_input",
+          "clip_range": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "source_column": "operating_margin",
+          "score_input_column": "operating_margin_score_input",
+          "clip_range": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "source_column": "current_ratio",
+          "score_input_column": "current_ratio_score_input",
+          "clip_range": [
+            0.0,
+            10.0
+          ]
+        },
+        {
+          "source_column": "debt_to_assets",
+          "score_input_column": "debt_to_assets_score_input",
+          "clip_range": [
+            0.0,
+            3.0
+          ]
+        },
+        {
+          "source_column": "debt_to_equity",
+          "score_input_column": "debt_to_equity_score_input",
+          "clip_range": [
+            -5.0,
+            10.0
+          ]
+        },
+        {
+          "source_column": "cash_to_assets",
+          "score_input_column": "cash_to_assets_score_input",
+          "clip_range": [
+            0.0,
+            2.0
+          ]
+        },
+        {
+          "source_column": "operating_cf_to_income",
+          "score_input_column": "operating_cf_to_income_score_input",
+          "clip_range": [
+            -5.0,
+            5.0
+          ]
+        },
+        {
+          "source_column": "operating_cf_to_liabilities",
+          "score_input_column": "operating_cf_to_liabilities_score_input",
+          "clip_range": [
+            -2.0,
+            2.0
+          ]
+        },
+        {
+          "source_column": "revenue_growth",
+          "score_input_column": "revenue_growth_score_input",
+          "clip_range": [
+            -1.0,
+            2.0
+          ]
+        },
+        {
+          "source_column": "net_income_growth",
+          "score_input_column": "net_income_growth_score_input",
+          "clip_range": [
+            -2.0,
+            3.0
+          ]
+        },
+        {
+          "source_column": "operating_income_growth",
+          "score_input_column": "operating_income_growth_score_input",
+          "clip_range": [
+            -2.0,
+            3.0
+          ]
+        },
+        {
+          "source_column": "assets_growth",
+          "score_input_column": "assets_growth_score_input",
+          "clip_range": [
+            -1.0,
+            2.0
+          ]
+        }
+      ]
+    }
+  },
+  "fraud_detection": {
+    "enabled_methods": {
+      "default_method": "isolation_forest",
+      "supported_methods": [
+        "isolation_forest",
+        "dbscan",
+        "autoregressive",
+        "transformer_autoencoder"
+      ],
+      "benchmark_base_methods": [
+        "isolation_forest",
+        "dbscan"
+      ],
+      "benchmark_optional_methods": [
+        "autoregressive",
+        "transformer_autoencoder"
+      ]
+    },
+    "feature_engineering": {
+      "computed_feature_columns": [
+        "return",
+        "vol_zscore_5d",
+        "vol_zscore_20d",
+        "ret_zscore_5d",
+        "ret_zscore_20d",
+        "hl_range_norm"
+      ],
+      "model_feature_selection_rule": "train_detect_anomalies selects columns containing 'zscore' or 'hl_range', plus column named exactly 'return'"
+    },
+    "isolation_forest": {
+      "contamination": 0.02,
+      "random_state": 42,
+      "anomaly_labeling": "zscore threshold on inverted decision_function",
+      "anomaly_z_threshold": 2.5
+    },
+    "dbscan": {
+      "eps": 1.2,
+      "min_samples": 8,
+      "anomaly_label": "cluster_label == -1"
+    },
+    "autoregressive_detector": {
+      "method_type": "rolling autoregressive residual detector",
+      "predicts": "log returns (one-step-ahead)",
+      "lag_order_p": 10,
+      "rolling_train_window": 120,
+      "residual_std_window": 30,
+      "anomaly_threshold_z": 3.0
+    },
+    "transformer_autoencoder": {
+      "window": 20,
+      "d_model": 32,
+      "nhead": 4,
+      "n_encoder_layers": 2,
+      "dim_feedforward": 128,
+      "std_window": 30,
+      "z_threshold": 2.5,
+      "epochs": 30,
+      "batch_size": 64,
+      "learning_rate": 0.001
+    }
+  },
+  "advisor_synthesis": {
+    "advisor_llm_model": "gpt-4o-mini",
+    "structured_prior_enabled": true,
+    "recommendation_prior_logic_summary": "compute_structured_recommendation_prior combines fundamentals recommendation + fraud risk + filing stress patterns to set a default verdict.",
+    "missing_evidence_behavior": "falls back to rule_based_advisor_fallback when LLM disabled, malformed, or fails; insufficient modules degrade recommendation/confidence conservatively.",
+    "evidence_source_categories": [
+      "filings",
+      "fundamentals",
+      "fraud",
+      "market_context"
+    ],
+    "answer_sources": [
+      "llm_advisor_grounded",
+      "fallback_rule_based"
+    ]
+  }
+}

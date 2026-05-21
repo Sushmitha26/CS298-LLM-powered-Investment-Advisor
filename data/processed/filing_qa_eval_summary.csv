@@ -1,0 +1,11 @@
+summary_type,group_key,total_questions,avg_ticker_accuracy,avg_section_hit_at_k,avg_keyword_coverage,avg_exact_match_normalized,count_fallback_rule_based,count_llm_grounded,recall_at_1,recall_at_3,recall_at_5,section_hit_rate,ticker_accuracy
+overall,all,18,1.0,0.8889,0.3778,0.0,0,18,0.6667,0.7778,0.8889,0.8889,1.0
+question_type,business_segments,3,1.0,1.0,0.25,0.0,0,3,0.6667,1.0,1.0,1.0,1.0
+question_type,products_services,3,1.0,1.0,0.4333,0.0,0,3,1.0,1.0,1.0,1.0,1.0
+question_type,revenue_drivers,3,1.0,1.0,0.6833,0.0,0,3,0.6667,1.0,1.0,1.0,1.0
+question_type,risk_factors,6,1.0,0.6667,0.2167,0.0,0,6,0.3333,0.3333,0.6667,0.6667,1.0
+question_type,strategy,3,1.0,1.0,0.4667,0.0,0,3,1.0,1.0,1.0,1.0,1.0
+ticker,AAPL,6,1.0,1.0,0.3417,0.0,0,6,0.5,0.8333,1.0,1.0,1.0
+ticker,NVDA,6,1.0,1.0,0.5583,0.0,0,6,0.8333,0.8333,1.0,1.0,1.0
+ticker,TSLA,6,1.0,0.6667,0.2333,0.0,0,6,0.6667,0.6667,0.6667,0.6667,1.0
+answer_source,llm_grounded,18,1.0,0.8889,0.3778,0.0,0,18,0.6667,0.7778,0.8889,0.8889,1.0

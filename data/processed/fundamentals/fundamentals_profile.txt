@@ -1,0 +1,107 @@
+============================================================
+FUNDAMENTALS DATA PROFILE
+============================================================
+
+--- Dataset Shapes ---
+Companies:  12173 rows, 3 columns
+Indicators: 1907883 rows, 9 columns
+
+--- Companies: Columns and dtypes ---
+  company_id: int64
+  name_latest: str
+  names_previous: str
+
+Sample rows (first 5):
+   company_id               name_latest names_previous
+0     1000045    Nicholas Financial Inc            NaN
+1     1000180              Sandisk Corp            NaN
+2     1000209  Medallion Financial Corp            NaN
+3     1000228          Henry Schein Inc            NaN
+4     1000229     Core Laboratories N V            NaN
+
+--- Indicators: Columns and dtypes ---
+  company_id: int64
+  indicator_id: str
+  2010: float64
+  2011: float64
+  2012: float64
+  2013: float64
+  2014: float64
+  2015: float64
+  2016: float64
+
+Sample rows (first 5):
+   company_id                                                              indicator_id  2010         2011         2012         2013         2014         2015  2016
+0     1000045                  AccountsPayableAndAccruedLiabilitiesCurrentAndNoncurrent   NaN    6612429.0    7405579.0    8924919.0    7841070.0    5839000.0   NaN
+1     1000045  AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment   NaN          NaN    2111343.0    2242703.0    2236449.0    2462000.0   NaN
+2     1000045                                                 AdjustmentForAmortization   NaN          NaN  -11482251.0  -13490892.0  -13852305.0  -13811000.0   NaN
+3     1000045                                                                    Assets   NaN  257236034.0  263835468.0  283429579.0  302528591.0  325309000.0   NaN
+4     1000045                                          AssetsHeldForSaleAtCarryingValue   NaN    1373001.0    1203664.0    1696330.0          NaN          NaN   NaN
+
+--- Summary Statistics ---
+Number of companies: 12173
+Number of unique indicators: 8529
+Number of year columns: 7
+
+--- Top 50 Most Frequent Indicators ---
+  LiabilitiesAndStockholdersEquity: 9469
+  Assets: 9460
+  NetIncomeLoss: 8926
+  StockholdersEquity: 8843
+  CashAndCashEquivalentsAtCarryingValue: 8735
+  CashAndCashEquivalentsPeriodIncreaseDecrease: 8412
+  RetainedEarningsAccumulatedDeficit: 8374
+  CommonStockSharesAuthorized: 8303
+  NetCashProvidedByUsedInOperatingActivities: 8192
+  CommonStockValue: 8093
+  CommonStockSharesIssued: 8092
+  NetCashProvidedByUsedInFinancingActivities: 8078
+  CommonStockParOrStatedValuePerShare: 7848
+  CommonStockSharesOutstanding: 7571
+  Liabilities: 7512
+  LiabilitiesCurrent: 7435
+  AssetsCurrent: 7432
+  PropertyPlantAndEquipmentNet: 7430
+  NetCashProvidedByUsedInInvestingActivities: 7412
+  OperatingIncomeLoss: 7205
+  IncomeTaxExpenseBenefit: 7031
+  InterestExpense: 6738
+  AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment: 6551
+  ShareBasedCompensation: 6484
+  DeferredTaxAssetsValuationAllowance: 6034
+  PreferredStockSharesAuthorized: 6003
+  WeightedAverageNumberOfSharesOutstandingBasic: 6001
+  PropertyPlantAndEquipmentGross: 5991
+  PaymentsToAcquirePropertyPlantAndEquipment: 5981
+  InterestPaid: 5970
+  AccountsPayableCurrent: 5668
+  ComprehensiveIncomeNetOfTax: 5576
+  EffectiveIncomeTaxRateReconciliationAtFederalStatutoryIncomeTaxRate: 5562
+  AccumulatedOtherComprehensiveIncomeLossNetOfTax: 5562
+  EarningsPerShareBasic: 5501
+  OperatingLeasesFutureMinimumPaymentsDueCurrent: 5498
+  WeightedAverageNumberOfDilutedSharesOutstanding: 5459
+  OperatingLeasesFutureMinimumPaymentsDueInTwoYears: 5440
+  DeferredIncomeTaxExpenseBenefit: 5315
+  OperatingLeasesFutureMinimumPaymentsDueInThreeYears: 5307
+  PreferredStockParOrStatedValuePerShare: 5294
+  AdditionalPaidInCapital: 5267
+  OperatingExpenses: 5187
+  OperatingLeasesFutureMinimumPaymentsDue: 5085
+  EarningsPerShareDiluted: 5084
+  DeferredTaxAssetsGross: 5083
+  Depreciation: 5068
+  OperatingLeasesFutureMinimumPaymentsDueInFourYears: 5056
+  GeneralAndAdministrativeExpense: 5014
+  DeferredTaxAssetsOperatingLossCarryforwards: 4981
+
+--- Missingness Summary (Year Columns) ---
+  2010: non_null=33323, null=1874560, pct_null=98.25%
+  2011: non_null=794499, null=1113384, pct_null=58.36%
+  2012: non_null=1131808, null=776075, pct_null=40.68%
+  2013: non_null=1131097, null=776786, pct_null=40.71%
+  2014: non_null=1139671, null=768212, pct_null=40.27%
+  2015: non_null=1049133, null=858750, pct_null=45.01%
+  2016: non_null=1587, null=1906296, pct_null=99.92%
+
+============================================================

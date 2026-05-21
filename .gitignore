@@ -1,0 +1,11 @@
+.env
+*.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+data/raw/companies.csv
+data/raw/indicators_by_company.csv
+data/processed/rag_chroma/
+*.sqlite3

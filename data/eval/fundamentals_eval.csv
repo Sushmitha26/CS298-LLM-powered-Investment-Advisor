@@ -1,0 +1,12 @@
+ticker,company_name,expected_bucket,expected_recommendation,notes
+AAPL,Apple Inc,mixed,Moderate,Large-cap quality profile with strong profitability and cash generation.
+MSFT,Microsoft Corp,mixed,Moderate,High-quality software platform with durable fundamentals.
+NVDA,Nvidia Corp,strong,Strong,High growth and strong profitability profile.
+JNJ,Johnson & Johnson,strong,Good,Defensive large-cap with stable long-term quality signals.
+PG,Procter & Gamble CO,mixed,Moderate,Defensive consumer staples profile expected to score strong.
+JPM,Jpmorgan Chase & CO,strong,Good,Large diversified bank with generally solid long-term fundamentals.
+XOM,Exxon Mobil Corp,weak,Weak,Cyclical commodity exposure can produce mixed scoring over time.
+TSLA,Tesla Motors Inc,weak,Weak,High-growth profile with potentially mixed quality signals.
+BAC,Bank OF America Corp /DE/,mixed,Moderate,Large bank expected to land in mixed-to-strong range; set mixed baseline.
+ABT,Abbott Laboratories,strong,Good,Healthcare profile expected near mixed range in this scoring setup.
+JAMN,Worlds Inc,weak,Weak,Speculative weak-profile proxy aligned with project fraud examples.

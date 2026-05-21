@@ -1,0 +1,12 @@
+ticker,company_name,expected_bucket,expected_recommendation,actual_score,actual_recommendation,strongest_area,biggest_watch_item,confidence,bucket_match,recommendation_match,notes
+AAPL,Apple Inc,mixed,Moderate,58.153,Moderate,Growth,Cash Flow Quality,high,1,1,Large-cap quality profile with strong profitability and cash generation.
+MSFT,Microsoft Corp,mixed,Moderate,54.6363,Moderate,Growth,Cash Flow Quality,high,1,1,High-quality software platform with durable fundamentals.
+NVDA,Nvidia Corp,strong,Strong,67.5684,Good,Balance Sheet,Profitability,high,1,0,High growth and strong profitability profile.
+JNJ,Johnson & Johnson,strong,Good,60.6563,Good,Profitability,Growth,high,1,1,Defensive large-cap with stable long-term quality signals.
+PG,Procter & Gamble CO,mixed,Moderate,58.3089,Moderate,Growth,Balance Sheet,high,1,1,Defensive consumer staples profile expected to score strong.
+JPM,Jpmorgan Chase & CO,strong,Good,60.6773,Good,Cash Flow Quality,Balance Sheet,high,1,1,Large diversified bank with generally solid long-term fundamentals.
+XOM,Exxon Mobil Corp,weak,Weak,42.058,Weak,Profitability,Cash Flow Quality,high,1,1,Cyclical commodity exposure can produce mixed scoring over time.
+TSLA,Tesla Motors Inc,weak,Weak,44.1035,Weak,Growth,Cash Flow Quality,high,1,1,High-growth profile with potentially mixed quality signals.
+BAC,Bank OF America Corp /DE/,mixed,Moderate,47.0805,Moderate,Profitability,Cash Flow Quality,medium,1,1,Large bank expected to land in mixed-to-strong range; set mixed baseline.
+ABT,Abbott Laboratories,strong,Good,60.1756,Good,Growth,Cash Flow Quality,high,1,1,Healthcare profile expected near mixed range in this scoring setup.
+JAMN,Worlds Inc,weak,Weak,38.197,Weak,Growth,Balance Sheet,medium,1,1,Speculative weak-profile proxy aligned with project fraud examples.

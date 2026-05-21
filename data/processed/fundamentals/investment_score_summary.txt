@@ -1,0 +1,59 @@
+========================================================================
+INVESTMENT SCORE SUMMARY (Phase 2)
+========================================================================
+
+--- Output shape ---
+  rows: 30926, cols: 73
+
+--- Number of rows scored ---
+  30926
+
+--- Missingness (fraction) ---
+  profitability_score: 0.2711
+  leverage_score: 0.0061
+  cashflow_score: 0.0131
+  growth_score: 0.2692
+  overall_investment_score: 0.0004
+
+--- Descriptive stats ---
+       profitability_score  leverage_score  cashflow_score  growth_score  overall_investment_score
+count         22543.000000    30737.000000    30521.000000  22601.000000              30915.000000
+mean             45.990947       52.337022       45.071374     56.150761                 48.769939
+std              19.014039       24.835125       17.789482     22.298222                 14.369976
+min              10.000000        7.500000        7.560454      0.000000                  5.028558
+25%              36.552466       36.388249       30.245997     39.480542                 39.171315
+50%              57.018301       53.888344       45.499879     58.884586                 49.945275
+75%              60.501879       73.171969       58.634528     73.504954                 59.297989
+max              90.000000       92.474907       92.500000     99.781748                 92.913972
+
+--- recommendation_label distribution ---
+  Moderate: 12124
+  Weak: 11587
+  Good: 6615
+  Strong: 589
+  <NA>: 11
+
+--- scoring_confidence distribution ---
+  high: 14910
+  medium: 13266
+  low: 2750
+
+--- Sample rows ---
+ company_id         name_latest  year  profitability_score  leverage_score  cashflow_score  growth_score  overall_investment_score recommendation_label scoring_confidence    top_strength_1        top_risk_1
+       1750            AAR Corp  2012            60.643335       79.288775       59.015864     53.749127                 63.518986                 Good             medium Cash Flow Quality            Growth
+       1750            AAR Corp  2013            60.895577       81.294454       58.455817     71.803571                 67.566955                 Good             medium     Profitability Cash Flow Quality
+       1750            AAR Corp  2014            60.159945       73.596278       12.407041     18.889308                 43.326675                 Weak             medium            Growth Cash Flow Quality
+       1750            AAR Corp  2015            60.717250       59.229990       43.364074     64.264589                 56.716609             Moderate             medium     Balance Sheet Cash Flow Quality
+       1800 Abbott Laboratories  2012            45.068800       74.309950       31.066293     80.214720                 55.907645             Moderate             medium     Profitability Cash Flow Quality
+       1800 Abbott Laboratories  2013            60.637282       68.741804       54.175411      7.471062                 50.414701             Moderate               high Cash Flow Quality            Growth
+       1800 Abbott Laboratories  2014            60.686192       59.150209       58.884924     52.886694                 58.291980             Moderate               high Cash Flow Quality            Growth
+       1800 Abbott Laboratories  2015            62.621090       60.682198       49.978407     68.620832                 60.175645                 Good               high     Balance Sheet Cash Flow Quality
+       1961          Worlds Inc  2013                  NaN       16.235809       28.573414     77.677929                 38.196988                 Weak             medium Cash Flow Quality     Balance Sheet
+       2034          Aceto Corp  2011            58.254881       75.401167       51.525567           NaN                 61.510185                 Good             medium     Profitability Cash Flow Quality
+       2034          Aceto Corp  2012            58.559307       75.583170       56.934108     87.710154                 68.239142                 Good               high     Profitability Cash Flow Quality
+       2034          Aceto Corp  2013            59.060336       70.220097       24.166339     86.998270                 58.714364             Moderate               high     Profitability Cash Flow Quality
+       2034          Aceto Corp  2014            59.403536       72.449259       21.946061     82.982188                 58.016328             Moderate               high     Profitability Cash Flow Quality
+       2034          Aceto Corp  2015            59.435691       78.747070       27.357751     69.685192                 58.293951             Moderate               high     Profitability Cash Flow Quality
+       2098    Acme United Corp  2011            58.280122       75.981294       53.438856           NaN                 62.298843                 Good             medium     Profitability Cash Flow Quality
+
+========================================================================

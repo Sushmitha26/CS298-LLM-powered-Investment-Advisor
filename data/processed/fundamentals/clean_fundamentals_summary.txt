@@ -1,0 +1,96 @@
+========================================================================
+CLEAN FUNDAMENTALS SUMMARY
+========================================================================
+
+--- Selected year columns (used) ---
+  2011
+  2012
+  2013
+  2014
+  2015
+
+(Underlying CSV column labels: ['2011', '2012', '2013', '2014', '2015'])
+
+--- Matched indicators (canonical -> indicator_id) ---
+  assets -> Assets
+  liabilities -> Liabilities
+  equity -> StockholdersEquity
+  net_income -> NetIncomeLoss
+  operating_income -> OperatingIncomeLoss
+  cash -> CashAndCashEquivalentsAtCarryingValue
+  operating_cash_flow -> NetCashProvidedByUsedInOperatingActivities
+  shares_outstanding -> CommonStockSharesOutstanding
+  current_assets -> AssetsCurrent
+  current_liabilities -> LiabilitiesCurrent
+  eps_basic -> EarningsPerShareBasic
+  eps_diluted -> EarningsPerShareDiluted
+
+--- Revenue indicators (loaded in wide table) ---
+  Priority order (coalesce):
+    SalesRevenueNet [yes]
+    Revenues [yes]
+    SalesRevenueGoodsNet [yes]
+    SalesRevenueServicesNet [yes]
+  Loaded for this run:
+    SalesRevenueNet
+    Revenues
+    SalesRevenueGoodsNet
+    SalesRevenueServicesNet
+
+--- Unmatched canonical features ---
+  (none)
+
+--- Output shape ---
+  rows: 34038, cols: 21
+
+--- Number of companies in output ---
+  9584
+
+--- Year range ---
+  2011 .. 2015
+
+--- Missingness per final feature column (non-revenue) ---
+  assets: null=771, pct_null=2.27%
+  liabilities: null=9061, pct_null=26.62%
+  equity: null=3585, pct_null=10.53%
+  net_income: null=3917, pct_null=11.51%
+  operating_income: null=9594, pct_null=28.19%
+  cash: null=3953, pct_null=11.61%
+  operating_cash_flow: null=9071, pct_null=26.65%
+  shares_outstanding: null=9075, pct_null=26.66%
+  current_assets: null=8409, pct_null=24.70%
+  current_liabilities: null=8400, pct_null=24.68%
+  eps_basic: null=15061, pct_null=44.25%
+  eps_diluted: null=16043, pct_null=47.13%
+
+--- Missingness revenue source columns (raw) ---
+  SalesRevenueNet: null=24912, pct_null=73.19%
+  Revenues: null=19615, pct_null=57.63%
+  SalesRevenueGoodsNet: null=28979, pct_null=85.14%
+  SalesRevenueServicesNet: null=30961, pct_null=90.96%
+
+--- Missingness canonical revenue ---
+  revenue: null=9459, pct_null=27.79%
+  revenue_source: null=9459, pct_null=27.79%
+
+--- Revenue source usage (row counts) ---
+  Revenues: 12990
+  <NA>: 9459
+  SalesRevenueNet: 9126
+  SalesRevenueGoodsNet: 1699
+  SalesRevenueServicesNet: 764
+
+--- First 10 rows ---
+   company_id          name_latest  year        assets  liabilities        equity    net_income  operating_income          cash  operating_cash_flow  shares_outstanding  current_assets  current_liabilities  eps_basic  eps_diluted  SalesRevenueNet  Revenues  SalesRevenueGoodsNet  SalesRevenueServicesNet       revenue   revenue_source
+0        1750             AAR Corp  2011  2.195653e+09          NaN  8.646490e+08  6.772300e+07               NaN  6.772000e+07                  NaN                 NaN    1.063272e+09         4.732260e+08       1.68         1.65     2.064998e+09       NaN          1.384224e+09              680774000.0  2.064998e+09  SalesRevenueNet
+1        1750             AAR Corp  2012  2.136900e+09          NaN  9.186000e+08  5.500000e+07               NaN  7.530000e+07         1.629000e+08                 NaN    1.033700e+09         3.890000e+08       1.38         1.38     2.137300e+09       NaN          1.228500e+09              908800000.0  2.137300e+09  SalesRevenueNet
+2        1750             AAR Corp  2013  2.199500e+09          NaN  9.995000e+08  7.290000e+07               NaN  8.920000e+07         1.398000e+08                 NaN    1.116900e+09         4.021000e+08       1.85         1.83     2.035000e+09       NaN          1.226300e+09              808700000.0  2.035000e+09  SalesRevenueNet
+3        1750             AAR Corp  2014  1.515000e+09          NaN  8.451000e+08  1.020000e+07               NaN  5.470000e+07        -4.300000e+07                 NaN    9.541000e+08         4.120000e+08       0.26         0.24     1.594300e+09       NaN          8.914000e+08              702900000.0  1.594300e+09  SalesRevenueNet
+4        1750             AAR Corp  2015  1.442100e+09          NaN           NaN  4.770000e+07               NaN  3.120000e+07         3.210000e+07                 NaN    8.731000e+08         3.290000e+08       1.37         1.37     1.662600e+09       NaN          9.014000e+08              761200000.0  1.662600e+09  SalesRevenueNet
+5        1800  Abbott Laboratories  2011  6.027689e+10          NaN  2.443983e+10           NaN      5.751948e+09  6.812820e+09                  NaN                 NaN    2.376877e+10         1.548023e+10       3.03         3.01     3.885126e+10       NaN                   NaN                      NaN  3.885126e+10  SalesRevenueNet
+6        1800  Abbott Laboratories  2012  6.723494e+10          NaN  2.672096e+10           NaN      8.084515e+09  1.080216e+10                  NaN                 NaN    3.132258e+10         1.328018e+10       3.76         3.72     3.987391e+10       NaN                   NaN                      NaN  3.987391e+10  SalesRevenueNet
+7        1800  Abbott Laboratories  2013  4.295300e+10          NaN  2.517100e+10  2.576000e+09      2.629000e+09  3.475000e+09         3.324000e+09                 NaN    1.924700e+10         9.507000e+09       1.64         1.62     2.184800e+10       NaN                   NaN                      NaN  2.184800e+10  SalesRevenueNet
+8        1800  Abbott Laboratories  2014  4.127500e+10          NaN  2.152600e+10  2.284000e+09      2.599000e+09  4.063000e+09         3.675000e+09                 NaN    1.526100e+10         1.053200e+10       1.50         1.49     2.024700e+10       NaN                   NaN                      NaN  2.024700e+10  SalesRevenueNet
+9        1800  Abbott Laboratories  2015  4.124700e+10          NaN  2.121100e+10  4.423000e+09      2.867000e+09  5.001000e+09         2.966000e+09                 NaN    1.415500e+10         9.186000e+09       2.94         2.92     2.040500e+10       NaN                   NaN                      NaN  2.040500e+10  SalesRevenueNet
+
+========================================================================
